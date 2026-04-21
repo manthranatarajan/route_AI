@@ -1,0 +1,23 @@
+{
+  "model_name": "GradientBoostingRegressor",
+  "mae": 2.14,
+  "rmse": 2.667,
+  "r2": 0.9049,
+  "training_samples": 32000,
+  "validation_samples": 8000,
+  "feature_importance": {
+    "hour_sin": 0.0003,
+    "hour_cos": 0.0003,
+    "day_sin": 0.0322,
+    "day_cos": 0.0001,
+    "segment_id": 0.001,
+    "historical_avg_speed": 0.7209,
+    "is_rush_hour": 0.1934,
+    "is_weekend": 0.0247,
+    "borough_encoded": 0.027,
+    "is_peak_morning": 0.0,
+    "is_peak_evening": 0.0
+  },
+  "baseline_mae": 7.04,
+  "improvement_over_baseline_pct": 69.6
+}

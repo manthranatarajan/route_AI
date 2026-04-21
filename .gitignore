@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+env/
+
+# ML artifacts (large binaries)
+ml/models/*.joblib
+ml/models/*.pkl
+ml/models/*.png
+
+# Data (large files — commit only sample/)
+data/raw/
+data/processed/*.pkl
+data/processed/*.csv
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+
+# Logs
+*.log
